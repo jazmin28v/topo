@@ -1,0 +1,12 @@
+total 12
+-rwxrwxrwx 1 jazjaz_28 jazjaz_28  711 Jun 18 11:06 Poligono.kml
+-rwxrwxrwx 1 jazjaz_28 jazjaz_28   66 Jun 18 22:18 archivovacio.txt
+-rwxrwxrwx 1 jazjaz_28 jazjaz_28    0 Jun 18 22:12 lsout.txt
+-rwxrwxrwx 1 jazjaz_28 jazjaz_28   86 Jun 16 23:05 puntos.txt
+-rwxrwxrwx 1 jazjaz_28 jazjaz_28 4811 Jun 17 20:11 test1.py
+Poligono.kml
+archivovacio.txt
+lsout.txt
+puntos.txt
+test1.py
+aabo de AGREGAR la salida del comando ls a este archivo escribiendo "comando >> archivo"

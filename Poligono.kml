@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <Placemark id="3">
+            <name>Poligono</name>
+            <Polygon id="2">
+                <outerBoundaryIs>
+                    <LinearRing id="6">
+                        <coordinates>-99.67639383376175,20.338741355802455,0.0 -99.67618900109238,20.339002381227345,0.0 -99.67567625863968,20.338952498535722,0.0 -99.6757324388777,20.338653555755975,0.0 -99.67639383376175,20.338741355802455,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>
